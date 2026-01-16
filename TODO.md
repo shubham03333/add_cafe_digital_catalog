@@ -1,0 +1,2 @@
+- [x] Edit src/components/MobileDishCard3D.jsx: Change popular badge position from top-4 right-4 to bottom-4 right-4
+- [x] Edit src/components/MobileDishCardFallback.jsx: Change popular badge position from top-2 right-2 to bottom-2 right-2
